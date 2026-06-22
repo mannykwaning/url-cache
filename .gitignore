@@ -1,0 +1,17 @@
+# Compiled output
+target/
+
+# Cache runtime directory (populated at runtime — not version controlled)
+cache/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

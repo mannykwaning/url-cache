@@ -1,0 +1,23 @@
+<configuration>
+
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <target>System.err</target>
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!--
+        Log levels:
+          DEBUG  - index load/save details, SHA-256 computation, file paths
+          INFO   - cache HIT / MISS, URL being fetched, index saved
+          WARN   - unexpected HTTP status, malformed index (recovering)
+          ERROR  - unrecoverable failures (network, disk, permissions)
+
+        Set to DEBUG during development; change to INFO for production.
+    -->
+    <root level="DEBUG">
+        <appender-ref ref="CONSOLE" />
+    </root>
+
+</configuration>
