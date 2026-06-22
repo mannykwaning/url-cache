@@ -93,7 +93,3 @@ CACHE_DIR=/tmp/my-cache java -jar target/url-cache.jar https://example.com
 | `slf4j-api` + `logback-classic` | Structured logging |
 | `junit-jupiter` | JUnit 5 unit testing |
 | `mockito-core` + `mockito-junit-jupiter` | Interface mocking in tests |
-
-## Assumptions
-
-See [DEV_PLAN.md](../DEV_PLAN.md) for the full list of assumptions and design decisions.
