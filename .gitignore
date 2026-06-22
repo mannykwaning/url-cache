@@ -2,7 +2,7 @@
 target/
 
 # Cache runtime directory (populated at runtime — not version controlled)
-cache/
+/cache/
 
 # IDE
 .idea/
